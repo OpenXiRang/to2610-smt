@@ -4,7 +4,7 @@ A hyper-threaded chip for the ECOS 2610 shuttle: one KianV core, two hardware th
 
 ![maturity](https://img.shields.io/badge/maturity-simulated-yellow) ![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0%20OR%20MulanPSL--2.0-blue)
 
-The core is upstream's KianV, its submodule untouched, taken from [`gf180mcu-kianv-rv32ima-sv32`](https://github.com/Tape-Out/gf180mcu-kianv-rv32ima-sv32); the peripherals and the pads are those of [`to2610-kvc`](https://github.com/Tape-Out/to2610-kvc); the second CLINT and the inter-hart page come from [`to2610-amp`](https://github.com/Tape-Out/to2610-amp) by way of `to2610-smp`. This repository adds one patch, `patch/smt.patch`, which `patch/mkpatch.py` regenerates: the two cores and the arbiter of `to2610-smp` become one core with two threads.
+The core is upstream's KianV, its submodule untouched, taken from [`gf180mcu-kianv-rv32ima-sv32`](https://github.com/Tape-Out/gf180mcu-kianv-rv32ima-sv32); the peripherals and the pads are those of [`to2610-kvc`](https://github.com/Tape-Out/to2610-kvc); the second CLINT and the inter-hart page come from `to2610-smp`. This repository adds one patch, `patch/smt.patch`, which `patch/mkpatch.py` regenerates: the two cores and the arbiter of `to2610-smp` become one core with two threads.
 
 The functions, the registers, the pad table, the tests and the limits are in [`docs/流片说明.md`](docs/流片说明.md); the tape-out report is generated from that file.
 
