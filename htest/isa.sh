@@ -5,7 +5,7 @@
 #   nap   1 号线程跑测试，0 号放开它之后睡着
 #   busy  1 号线程跑测试，0 号放开它之后不停地改自己的寄存器、CSR 与内存
 # 1 号线程上测试环境的头文件换成 htest/isa/env1 的那一份（上游的把 0 号以外的 hart 挡住，那里反过来）。
-# 用法：isa.sh <输出目录> <编好的 Vtb 所在目录> <gf180mcu-kianv-rv32ima-sv32 仓>
+# 用法：isa.sh <输出目录> <编好的 Vtb 所在目录> <kianv-soc 仓>
 set -euo pipefail
 cd "$(dirname "$0")/.."
 O=$(realpath -m "$1")

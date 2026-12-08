@@ -6,7 +6,7 @@
 #   在这一颗上起 Linux 的两遍交给后面的作业（to2610-smp 的 htest/linux-boot.sh）：仿真器、两份 Flash 镜像与脚本留在 build/relay
 #   threads  riscv-tests 在两个线程上各跑，三种轮法（htest/isa.sh）
 #   smt    两个线程跑同一份程序：编号、四种加法、预留跨线程、核间中断、1 号的计时器、睡与醒、收回与再放开
-# 用法：chip.sh <输出目录> <gf180mcu-kianv-rv32ima-sv32 仓> <to2610-kvc 仓> <to2610-smp 仓>。
+# 用法：chip.sh <输出目录> <kianv-soc 仓> <to2610-kvc 仓> <to2610-smp 仓>。
 # 已经跑过 ran asic 的，把输出目录给 CHIP_ASIC
 set -euo pipefail
 cd "$(dirname "$0")/.."
