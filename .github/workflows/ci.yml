@@ -9,7 +9,7 @@ on:
         default: ''
 jobs:
   ip:
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -24,7 +24,7 @@ jobs:
   # 在这一颗上起 Linux 的两遍各是一串接力，两串同时跑：每棒跑满四个半小时交断点，走完了余下的棒直接收工
   linux-1:
     needs: ip
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -38,7 +38,7 @@ jobs:
       stage: linux-1
   linux-2:
     needs: linux-1
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -53,7 +53,7 @@ jobs:
       stage: linux-2
   linux-3:
     needs: linux-2
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -68,7 +68,7 @@ jobs:
       stage: linux-3
   linux-4:
     needs: linux-3
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -83,7 +83,7 @@ jobs:
       stage: linux-4
   smp-1:
     needs: ip
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -97,7 +97,7 @@ jobs:
       stage: smp-1
   smp-2:
     needs: smp-1
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -112,7 +112,7 @@ jobs:
       stage: smp-2
   smp-3:
     needs: smp-2
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -127,7 +127,7 @@ jobs:
       stage: smp-3
   smp-4:
     needs: smp-3
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:

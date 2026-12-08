@@ -10,7 +10,7 @@ on:
         default: ''
 jobs:
   asic:
-    uses: Tape-Out/.github/.github/workflows/asic.yml@main
+    uses: Tape-Out/.github/.github/workflows/asic-flow.yml@main
     with:
       flow: ${{ inputs.flow }}
       dep-refs: ${{ inputs.dep_refs }}
